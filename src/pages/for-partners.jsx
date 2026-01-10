@@ -8,15 +8,15 @@ const PartnerPage = () => {
   return (
     <>
       <Head>
-        <title>Partners | Nexus</title>
-        <meta name="description" content="Grow your business with Nexus." />
+        <title>Partners | CivicHub</title>
+        <meta name="description" content="Grow your business with CivicHub." />
       </Head>
       <Menu />
       <main className="bg-primary min-h-screen pt-20">
 
         {/* Header */}
         <div className="text-center py-20 px-6">
-          <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">Grow with Nexus.</h1>
+          <h1 className="text-5xl md:text-6xl font-bold text-white mb-6">Grow with CivicHub.</h1>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">Join the ecosystem that is digitizing the local economy. Whether you sell, deliver, or manage, there is a place for you.</p>
         </div>
 

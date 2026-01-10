@@ -7,8 +7,8 @@ const AboutUs = () => {
   return (
     <>
       <Head>
-        <title>About Nexus | Bridging the Digital Divide</title>
-        <meta name="description" content="Building the digital infrastructure for the next billion. Our mission, journey, and the team behind Nexus." />
+        <title>About CivicHub | Bridging the Digital Divide</title>
+        <meta name="description" content="Building the digital infrastructure for the next billion. Our mission, journey, and the team behind CivicHub." />
       </Head>
       <Menu />
       <main className="bg-primary min-h-screen pt-32 pb-20">
@@ -17,7 +17,7 @@ const AboutUs = () => {
         <div className="container mx-auto px-6 mb-24 text-center">
           <h1 className="text-5xl font-bold text-white mb-8">Bridging the <br /><span className="text-accent">Digital Divide</span></h1>
           <div className="max-w-3xl mx-auto space-y-6 text-xl text-gray-400 leading-relaxed font-light">
-            <p>Technology should be a right, not a luxury. At Nexus, we build the digital infrastructure that empowers rural communities to thrive in the modern economy.</p>
+            <p>Technology should be a right, not a luxury. At CivicHub, we build the digital infrastructure that empowers rural communities to thrive in the modern economy.</p>
             <p>We don't just build apps; we build ecosystems where commerce, governance, and daily life intersect seamlessly.</p>
           </div>
         </div>

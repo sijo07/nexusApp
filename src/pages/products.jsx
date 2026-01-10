@@ -9,7 +9,7 @@ const Products = () => {
     return (
         <>
             <Head>
-                <title>Nexus Products | Commerce, Logistics & Governance</title>
+                <title>CivicHub Products | Commerce, Logistics & Governance</title>
                 <meta name="description" content="Explore our modular operating system: Hyper-local Marketplace, Precision Logistics, and Digital Governance tools." />
             </Head>
             <Menu />

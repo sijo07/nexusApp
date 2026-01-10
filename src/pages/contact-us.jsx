@@ -9,7 +9,7 @@ const ContactUs = () => {
   return (
     <>
       <Head>
-        <title>Contact Nexus | Support & Sales</title>
+        <title>Contact CivicHub | Support & Sales</title>
         <meta name="description" content="Get in touch. Contact our sales team for partnerships or our support team for assistance." />
       </Head>
       <Menu />
@@ -30,7 +30,7 @@ const ContactUs = () => {
                 </div>
                 <div>
                   <h4 className="text-white font-bold mb-2">Email</h4>
-                  <a href="mailto:info@nexus.com" className="text-accent hover:underline">info@nexus.com</a>
+                  <a href="mailto:info@civichub.com" className="text-accent hover:underline">info@civichub.com</a>
                 </div>
                 <div>
                   <h4 className="text-white font-bold mb-2">Live Chat</h4>

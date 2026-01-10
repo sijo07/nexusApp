@@ -38,8 +38,8 @@ const Menu = () => {
           {/* Logo */}
           <Link href="/">
             <div className="flex items-center gap-3 cursor-pointer group">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-accent to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg border border-white/20 transition-transform group-hover:scale-105">N</div>
-              <span className="text-2xl font-bold text-white tracking-tight font-display">Nexus</span>
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-accent to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg border border-white/20 transition-transform group-hover:scale-105">C</div>
+              <span className="text-2xl font-bold text-white tracking-tight font-display">CivicHub</span>
             </div>
           </Link>
 
@@ -91,8 +91,8 @@ const Menu = () => {
         {/* Header (Logo + Close) */}
         <div className="w-full p-6 flex justify-between items-center z-10 shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-accent to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg border border-white/20">N</div>
-            <span className="text-2xl font-bold text-white tracking-tight font-display">Nexus</span>
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-accent to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg border border-white/20">C</div>
+            <span className="text-2xl font-bold text-white tracking-tight font-display">CivicHub</span>
           </div>
           <button
             onClick={() => setIsOpen(false)}

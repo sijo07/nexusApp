@@ -18,7 +18,7 @@ const Hero = () => {
                 <div className="mb-8 animate-fade-in-up opacity-0" style={{ animationDelay: '0.1s' }}>
                     <div className="px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm flex items-center gap-2">
                         <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-                        <span className="text-sm font-medium text-gray-300">Nexus 2.0 is now live</span>
+                        <span className="text-sm font-medium text-gray-300">CivicHub 2.0 is now live</span>
                     </div>
                 </div>
 

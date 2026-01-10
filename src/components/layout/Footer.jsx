@@ -11,8 +11,8 @@ const Footer = () => {
                     {/* Brand Column */}
                     <div className="lg:col-span-2 space-y-6">
                         <div className="flex items-center gap-3">
-                            <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-accent to-purple-600 flex items-center justify-center text-white font-bold font-display shadow-lg">N</div>
-                            <span className="text-2xl font-bold text-white tracking-tight">Nexus</span>
+                            <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-accent to-purple-600 flex items-center justify-center text-white font-bold font-display shadow-lg">C</div>
+                            <span className="text-2xl font-bold text-white tracking-tight">CivicHub</span>
                         </div>
                         <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
                             The operating system for the next billion. Digitizing commerce, logistics, and governance for local communities.
@@ -70,7 +70,7 @@ const Footer = () => {
                 </div>
 
                 <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-                    <p className="text-xs text-gray-600">© 2026 Nexus Inc. All rights reserved.</p>
+                    <p className="text-xs text-gray-600">© 2026 CivicHub Inc. All rights reserved.</p>
                     <div className="flex gap-6 text-xs text-gray-600">
                         <span>Made with 🤍 in Kerala</span>
                         <span>System Status: <span className="text-green-500">Normal</span></span>

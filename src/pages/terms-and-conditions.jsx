@@ -6,7 +6,7 @@ const TermsAndConditions = () => {
     return (
         <>
             <Head>
-                <title>Terms | Nexus</title>
+                <title>Terms | CivicHub</title>
             </Head>
             <Menu />
             <main className="bg-primary min-h-screen pt-32 pb-20">
@@ -17,12 +17,12 @@ const TermsAndConditions = () => {
                     <div className="space-y-12 text-gray-300 leading-relaxed font-light">
                         <section>
                             <h2 className="text-2xl font-bold text-white mb-4">1. Acceptance of Terms</h2>
-                            <p>By accessing and using the Nexus platform ("Service"), you accept and agree to be bound by the terms and provision of this agreement. In addition, when using these particular services, you shall be subject to any posted guidelines or rules applicable to such services.</p>
+                            <p>By accessing and using the CivicHub platform ("Service"), you accept and agree to be bound by the terms and provision of this agreement. In addition, when using these particular services, you shall be subject to any posted guidelines or rules applicable to such services.</p>
                         </section>
 
                         <section>
                             <h2 className="text-2xl font-bold text-white mb-4">2. Description of Service</h2>
-                            <p>Nexus provides a digital operating system for local communities, including but not limited to commerce facilitation, logistics management, and governance tools. You are responsible for obtaining access to the Service and that access may involve third party fees (such as Internet service provider or airtime charges).</p>
+                            <p>CivicHub provides a digital operating system for local communities, including but not limited to commerce facilitation, logistics management, and governance tools. You are responsible for obtaining access to the Service and that access may involve third party fees (such as Internet service provider or airtime charges).</p>
                         </section>
 
                         <section>

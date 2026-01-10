@@ -15,7 +15,7 @@ const Signup = () => {
     return (
         <>
             <Head>
-                <title>Get Started | Nexus</title>
+                <title>Get Started | CivicHub</title>
             </Head>
             <div className="min-h-screen flex items-center justify-center bg-[#050505] relative overflow-hidden font-inter">
 
@@ -33,8 +33,8 @@ const Signup = () => {
                         <div className="relative z-10">
                             <Link href="/">
                                 <div className="flex items-center gap-3 cursor-pointer group w-fit">
-                                    <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg border border-white/20">N</div>
-                                    <span className="text-2xl font-bold text-white tracking-tight">Nexus</span>
+                                    <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-lg border border-white/20">C</div>
+                                    <span className="text-2xl font-bold text-white tracking-tight">CivicHub</span>
                                 </div>
                             </Link>
                         </div>
@@ -45,7 +45,7 @@ const Signup = () => {
 
                             <div className="space-y-8">
                                 {[
-                                    { title: 'Create Account', desc: 'Secure your unique Nexus ID.' },
+                                    { title: 'Create Account', desc: 'Secure your unique CivicHub ID.' },
                                     { title: 'Verify Identity', desc: 'Instant KYC check.' },
                                     { title: 'Access Ecosystem', desc: 'Connect to your local grid.' }
                                 ].map((s, i) => (

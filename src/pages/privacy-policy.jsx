@@ -6,7 +6,7 @@ const PrivacyPolicy = () => {
     return (
         <>
             <Head>
-                <title>Privacy | Nexus</title>
+                <title>Privacy | CivicHub</title>
             </Head>
             <Menu />
             <main className="bg-primary min-h-screen pt-32 pb-20">
@@ -17,7 +17,7 @@ const PrivacyPolicy = () => {
                     <div className="space-y-12 text-gray-300 leading-relaxed font-light">
                         <section>
                             <p className="text-xl text-gray-400 border-l-4 border-accent pl-6 py-2 bg-white/5 rounded-r-lg">
-                                Your privacy is critically important to us. At Nexus, we have a few fundamental principles:
+                                Your privacy is critically important to us. At CivicHub, we have a few fundamental principles:
                             </p>
                         </section>
 
@@ -42,7 +42,7 @@ const PrivacyPolicy = () => {
                             <div className="grid md:grid-cols-2 gap-4 mt-6">
                                 <div className="bg-secondary p-6 rounded-xl border border-white/5">
                                     <h4 className="font-bold text-white mb-2">With Consent</h4>
-                                    <p className="text-sm text-gray-400">We will share personal information with companies, organizations, or individuals outside of Nexus when we have your consent to do so.</p>
+                                    <p className="text-sm text-gray-400">We will share personal information with companies, organizations, or individuals outside of CivicHub when we have your consent to do so.</p>
                                 </div>
                                 <div className="bg-secondary p-6 rounded-xl border border-white/5">
                                     <h4 className="font-bold text-white mb-2">For Legal Reasons</h4>
@@ -53,7 +53,7 @@ const PrivacyPolicy = () => {
 
                         <section>
                             <h2 className="text-2xl font-bold text-white mb-4">Security</h2>
-                            <p>We work hard to protect Nexus and our users from unauthorized access to or unauthorized alteration, disclosure, or destruction of information we hold. We use state-of-the-art encryption (AES-256) for all data at rest and in transit.</p>
+                            <p>We work hard to protect CivicHub and our users from unauthorized access to or unauthorized alteration, disclosure, or destruction of information we hold. We use state-of-the-art encryption (AES-256) for all data at rest and in transit.</p>
                         </section>
                     </div>
                 </div>

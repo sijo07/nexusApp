@@ -6,7 +6,7 @@ const CookiePolicy = () => {
     return (
         <>
             <Head>
-                <title>Cookie Policy | Nexus</title>
+                <title>Cookie Policy | CivicHub</title>
             </Head>
             <Menu />
             <main className="bg-primary min-h-screen pt-32 pb-20">
@@ -17,7 +17,7 @@ const CookiePolicy = () => {
                     <div className="space-y-12 text-gray-300 leading-relaxed font-light">
                         <section>
                             <p className="text-xl text-gray-400 border-l-4 border-accent pl-6 py-2 bg-white/5 rounded-r-lg">
-                                This policy explains how Nexus uses cookies and similar technologies to recognize you when you visit our website or use our app.
+                                This policy explains how CivicHub uses cookies and similar technologies to recognize you when you visit our website or use our app.
                             </p>
                         </section>
 
@@ -38,6 +38,7 @@ const CookiePolicy = () => {
 
                         <section>
                             <h2 className="text-2xl font-bold text-white mb-4">How can I control cookies?</h2>
+                            <p>We work hard to protect CivicHub and our users from unauthorized access to or unauthorized alteration, disclosure, or destruction of information we hold. We use state-of-the-art encryption (AES-256) for all data at rest and in transit.</p>
                             <p>You have the right to decide whether to accept or reject cookies. You can set or amend your web browser controls to accept or refuse cookies. If you choose to reject cookies, you may still use our website though your access to some functionality and areas of our website may be restricted.</p>
                         </section>
                     </div>
